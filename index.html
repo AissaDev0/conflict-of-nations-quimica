@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conflict of Nations — Strategic Warfare</title>
+    <meta name="description" content="Turn-based grand strategy game. Conquer territories, build empires, command armies.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="game-container"></div>
+
+    <!-- Phaser 3 -->
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+
+    <!-- Core Systems (order matters — no dependencies on Phaser) -->
+    <script src="js/core/GameState.js"></script>
+    <script src="js/core/TerritoryManager.js"></script>
+    <script src="js/core/EconomyManager.js"></script>
+    <script src="js/core/ConstructionManager.js"></script>
+    <script src="js/core/MilitaryManager.js"></script>
+    <script src="js/core/CombatResolver.js"></script>
+    <script src="js/core/AIPlayer.js"></script>
+    <script src="js/core/TurnEngine.js"></script>
+
+    <!-- Scenes -->
+    <script src="js/scenes/MenuScene.js"></script>
+    <script src="js/scenes/WorldMapScene.js"></script>
+    <script src="js/scenes/BattleScene.js"></script>
+
+    <!-- Game Init (must be last) -->
+    <script src="js/game.js"></script>
+
+</body>
+</html>
